@@ -50,6 +50,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -94,6 +102,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -146,6 +162,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -220,6 +244,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -270,6 +302,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -309,6 +349,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -356,6 +404,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -395,6 +451,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -442,6 +506,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -481,6 +553,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -536,6 +616,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -575,6 +663,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -622,6 +718,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -661,6 +765,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -708,6 +820,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -747,6 +867,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -794,6 +922,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -833,6 +969,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -880,6 +1024,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -919,6 +1071,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -971,6 +1131,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1010,6 +1178,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -1057,6 +1233,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1096,6 +1280,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -1145,6 +1337,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1184,6 +1384,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -1231,6 +1439,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1270,6 +1486,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -1317,6 +1541,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1356,6 +1588,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -1411,6 +1651,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1450,6 +1698,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -1497,6 +1753,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1536,6 +1800,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -1583,6 +1855,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "symbols_layer_active",
               "value": 1
@@ -1622,6 +1902,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },

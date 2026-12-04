@@ -42,6 +42,14 @@
                   "vendor_id": 48875
                 }
               ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
             }
           ]
         },
@@ -93,6 +101,14 @@
                   "vendor_id": 48875
                 }
               ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
             }
           ]
         },
@@ -132,6 +148,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             },
@@ -178,6 +202,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             }
@@ -239,6 +271,14 @@
                   "vendor_id": 48875
                 }
               ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
             }
           ]
         },
@@ -278,6 +318,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             }
@@ -320,6 +368,14 @@
                   "vendor_id": 48875
                 }
               ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
             }
           ]
         },
@@ -353,6 +409,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             }
@@ -390,6 +454,14 @@
                   "vendor_id": 48875
                 }
               ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
             }
           ]
         },
@@ -423,6 +495,14 @@
               "identifiers": [
                 {
                   "vendor_id": 48875
+                }
+              ]
+            },
+            {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
                 }
               ]
             }

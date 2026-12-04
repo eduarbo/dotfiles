@@ -1,4 +1,4 @@
-import { profile, CRKBD, BEEKEEB } from '../lib/index.js';
+import { profile, CRKBD, BEEKEEB, FLAN36 } from '../lib/index.js';
 import type { KarabinerConfig } from '../lib/index.js';
 import {
   emacsKeybindings,
@@ -25,23 +25,33 @@ const defaultProfile = [
 const profiles = [
   profile('Empty'),
   profile('Default', defaultProfile),
-  profile('Default (disable built-in kbd when Corne or Piantor is connected)', defaultProfile, {
-    selected: true,
-    devices: [
-      {
-        identifiers: CRKBD,
-        disable_built_in_keyboard_if_exists: true,
-        ignore: false,
-        manipulate_caps_lock_led: true,
-      },
-      {
-        identifiers: BEEKEEB,
-        disable_built_in_keyboard_if_exists: true,
-        ignore: false,
-        manipulate_caps_lock_led: true,
-      },
-    ],
-  }),
+  profile(
+    'Default (disable built-in kbd when Corne, Piantor or Flan36 is connected)',
+    defaultProfile,
+    {
+      selected: true,
+      devices: [
+        {
+          identifiers: CRKBD,
+          disable_built_in_keyboard_if_exists: true,
+          ignore: false,
+          manipulate_caps_lock_led: true,
+        },
+        {
+          identifiers: BEEKEEB,
+          disable_built_in_keyboard_if_exists: true,
+          ignore: false,
+          manipulate_caps_lock_led: true,
+        },
+        {
+          identifiers: FLAN36,
+          disable_built_in_keyboard_if_exists: true,
+          ignore: false,
+          manipulate_caps_lock_led: true,
+        },
+      ],
+    },
+  ),
 ];
 
 const globalSettings = {

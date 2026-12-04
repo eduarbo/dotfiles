@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { karabiner, complexModifications } from './karabiner.js';
-import { BEEKEEB, CRKBD, GAMES, type Condition } from '../lib/index.js';
+import { BEEKEEB, CRKBD, FLAN36, GAMES, type Condition } from '../lib/index.js';
 
 describe('karabiner config', () => {
   it('has global settings', () => {
@@ -28,12 +28,13 @@ describe('karabiner config', () => {
     expect(defaultProfile.complex_modifications?.rules.length).toBeGreaterThan(0);
   });
 
-  it('third profile disables the built-in keyboard for the Corne and Piantor and is selected', () => {
+  it('third profile disables the built-in keyboard for the Corne, Piantor and Flan36 and is selected', () => {
     const keebsProfile = karabiner.profiles[2];
     expect(keebsProfile.selected).toBe(true);
     expect(keebsProfile.devices?.map((device) => device.identifiers.vendor_id)).toEqual([
       CRKBD.vendor_id,
       BEEKEEB.vendor_id,
+      FLAN36.vendor_id,
     ]);
     for (const device of keebsProfile.devices ?? []) {
       expect(device.disable_built_in_keyboard_if_exists).toBe(true);

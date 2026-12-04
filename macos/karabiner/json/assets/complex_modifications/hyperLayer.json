@@ -43,6 +43,14 @@
               ]
             },
             {
+              "type": "device_unless",
+              "identifiers": [
+                {
+                  "vendor_id": 7504
+                }
+              ]
+            },
+            {
               "type": "variable_if",
               "name": "super_layer_active",
               "value": 1

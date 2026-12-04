@@ -1,4 +1,4 @@
-import { BEEKEEB, CRKBD, GAMES } from './consts/index.js';
+import { BEEKEEB, CRKBD, FLAN36, GAMES } from './consts/index.js';
 import type { VariableType } from './enums/index.js';
 import type { Variable } from './toEvent.js';
 
@@ -77,9 +77,18 @@ export const ignoreBeekeb: Condition = {
   ],
 };
 
+export const ignoreFlan36: Condition = {
+  type: 'device_unless',
+  identifiers: [
+    {
+      vendor_id: FLAN36.vendor_id,
+    },
+  ],
+};
+
 export const ignoreGames: Condition = {
   type: 'frontmost_application_unless',
   bundle_identifiers: GAMES,
 };
 
-export const ignoreKeebs: Condition[] = [ignoreCrkbd, ignoreBeekeb];
+export const ignoreKeebs: Condition[] = [ignoreCrkbd, ignoreBeekeb, ignoreFlan36];
